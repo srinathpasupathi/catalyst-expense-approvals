@@ -177,6 +177,15 @@ Submitting is protected by a [unique column](https://docs.catalyst.zoho.com/en/c
 
 If you need receipts, mileage, policies, reimbursement or accounting entries, use a finished expense product. Use this when you want a small approval flow you can change, or a pattern for one-time decisions on Data Store.
 
+## Related examples
+
+- [catalyst-helpdesk](https://github.com/srinathpasupathi/catalyst-helpdesk): tickets, replies and internal notes
+- [catalyst-appointment-booking](https://github.com/srinathpasupathi/catalyst-appointment-booking): take bookings without double booking
+- [catalyst-feedback-board](https://github.com/srinathpasupathi/catalyst-feedback-board): collect ideas and votes from visitors
+- [catalyst-saas-starter](https://github.com/srinathpasupathi/catalyst-saas-starter): start a multi-tenant web app with workspaces and roles
+
+All examples, sorted by what you want to build: [catalyst-examples](https://github.com/srinathpasupathi/catalyst-examples).
+
 ## License
 
 MIT. `npm run build` puts parts of the Apache-2.0 licensed `@zcatalyst` packages into `client/auth.bundle.js`.
