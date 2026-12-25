@@ -29,7 +29,7 @@ Expense approvals on Catalyst by Zoho. One web client, one Advanced I/O function
 - Failed calls reject with a plain object `{ statusCode, code, message }`, not an `Error`.
 - Only visitors without a login were tested live. The signed-in flow was tested on the local fake. Do not tell the user it is proven.
 - The SDK repeats a request after a connection error, so an insert can report a duplicate of itself. Read the row back and see whose `decision_id` it has.
-- A conditional UPDATE is not a lock: several overlapping calls can all get the row back. Use an insert into a unique column.
+- A conditional UPDATE is not a lock. Use an insert into a unique column.
 - `LIMIT offset,count` counts from 1.
 - An Advanced I/O function is at `/server/expenses_api/...`, without `/execute`.
 - ZCQL has no bind parameters here. Only values that pass `literal()` in `store.js` may go into a query.
