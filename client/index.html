@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Expenses</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Expenses</h1>
+    <p id="who" hidden><span id="name"></span> <button id="sign-out" type="button" class="plain">Sign out</button></p>
+  </header>
+  <main>
+    <p id="notice" role="status"></p>
+
+    <section id="signed-out" hidden>
+      <p>Sign in to submit an expense or to review one.</p>
+      <button id="sign-in" type="button">Sign in</button>
+    </section>
+
+    <div id="signed-in" hidden>
+      <section id="queue" hidden aria-labelledby="queue-title">
+        <h2 id="queue-title">Waiting for a decision</h2>
+        <ul id="queue-list" class="list"></ul>
+        <button id="queue-more" type="button" class="plain" hidden>Show more</button>
+      </section>
+
+      <section aria-labelledby="new-title">
+        <h2 id="new-title">New expense</h2>
+        <form id="form">
+          <label><span>Amount (<span id="currency"></span>)</span>
+            <input name="amount" inputmode="decimal" autocomplete="off" required>
+          </label>
+          <label>Category
+            <select name="category" required></select>
+          </label>
+          <label>Date spent
+            <input name="spentOn" type="date" required>
+          </label>
+          <label>What was it for?
+            <textarea name="description" rows="3" maxlength="500" required></textarea>
+          </label>
+          <button>Submit</button>
+        </form>
+      </section>
+
+      <section aria-labelledby="mine-title">
+        <h2 id="mine-title">My expenses</h2>
+        <ul id="mine-list" class="list"></ul>
+        <button id="mine-more" type="button" class="plain" hidden>Show more</button>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

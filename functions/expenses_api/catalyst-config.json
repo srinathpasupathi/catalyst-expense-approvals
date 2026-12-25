@@ -1,0 +1,14 @@
+{
+  "deployment": {
+    "name": "expenses_api",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "MANAGER_ROLES": "Manager",
+      "CURRENCY": "USD"
+    }
+  },
+  "execution": {
+    "main": "index.js"
+  }
+}
