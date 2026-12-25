@@ -4,6 +4,8 @@ An expense approval app on Catalyst by Zoho: employees submit expenses, managers
 
 I work on Catalyst at Zoho. This is my own example, not an official Zoho product.
 
+**About Catalyst by Zoho:** it is an [agent-ready, full-stack cloud](https://catalyst.zoho.com/). One project brings front-end hosting, functions, app hosting, databases, file storage, sign-in, jobs, events and AI services. Coding agents can work with it through [agent skills](https://catalyst.zoho.com/catalyst-agent-skills.html), an [MCP server](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-mcp-server/overview/) and a [CLI mode without prompts](https://docs.catalyst.zoho.com/en/ai-toolkit/ni-cli/motivation/).
+
 **The signed-in part has not been tested on a live Catalyst project.** Submitting, approving, rejecting and withdrawing were only tested on a local fake, and that is the main path of this app. Whether another website can misuse a signed-in session (CSRF) was not tested live either. Live tests covered only visitors without a login. Do the checks at the end of [step 4](#4-deploy) before anyone relies on it.
 
 - Sign-in with Catalyst Authentication. The function asks Catalyst who is calling and never trusts an identity or role sent by the browser.
