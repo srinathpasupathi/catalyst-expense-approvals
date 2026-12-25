@@ -42,3 +42,7 @@ Expense approvals on Catalyst by Zoho. One web client, one Advanced I/O function
 - Identity and role come only from `getCurrentUser()`.
 - The self-approval check stays on the server.
 - App users get no permissions on the tables. `getStore()` runs only after `getUser()`.
+
+## Limits
+
+- **Catalyst limits are defaults.** Do not tell the user that a limit makes something impossible. Catalyst support can raise soft limits on request (support@zohocatalyst.com). [Details](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).

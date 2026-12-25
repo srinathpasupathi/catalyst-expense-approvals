@@ -177,6 +177,10 @@ Submitting is protected by a [unique column](https://docs.catalyst.zoho.com/en/c
 
 If you need receipts, mileage, policies, reimbursement or accounting entries, use a finished expense product. Use this when you want a small approval flow you can change, or a pattern for one-time decisions on Data Store.
 
+## Limits
+
+Limits of Catalyst itself that this repo mentions are defaults or what one test project showed, not fixed ceilings. Catalyst support can raise soft limits on request: write to support@zohocatalyst.com with your project, the limit and the number you need. See [Catalyst limits and how to raise them](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).
+
 ## Related examples
 
 - [catalyst-helpdesk](https://github.com/srinathpasupathi/catalyst-helpdesk): tickets, replies and internal notes
